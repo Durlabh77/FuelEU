@@ -1,0 +1,7 @@
+# Reflection on AI Agent Usage
+
+Using an AI coding agent for this assignment was most effective when I treated it as a fast implementation partner rather than an autopilot. The largest gain came from generating boilerplate and repetitive integration work quickly: endpoint skeletons, DTO mappings, tab wiring, and initial tests. That removed a lot of mechanical effort and let me focus on domain correctness (FuelEU formulas, validation rules for banking/pooling, and architecture boundaries).
+
+The main limitation was that generated code sometimes assumed defaults that were not true in the local project. For example, the frontend scaffold turned out to be a vanilla TypeScript template, so React integration and entrypoint updates were needed. Tailwind setup also required a version-specific fix. This showed that AI output is strongest as a draft and weaker as a final source of truth unless every step is validated.
+
+Overall, efficiency improved significantly versus manual coding from scratch, especially in the first 70% of the task. The final 30% still required human judgment: debugging build/test issues, aligning details to specification, and checking architectural consistency. Next time, I would improve the process by adding stricter automated checks earlier (lint + typecheck + test pipeline from the start), and by creating prompt templates for each layer (domain, ports, adapters, UI) to reduce rework.
